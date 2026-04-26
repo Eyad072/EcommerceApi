@@ -1,0 +1,12 @@
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\bin\Debug\net8.0\Ecommerce.Core.deps.json
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\bin\Debug\net8.0\Ecommerce.Core.dll
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\bin\Debug\net8.0\Ecommerce.Core.pdb
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.csproj.AssemblyReference.cache
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.AssemblyInfoInputs.cache
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.AssemblyInfo.cs
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.csproj.CoreCompileInputs.cache
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.dll
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\refint\Ecommerce.Core.dll
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.pdb
+D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\ref\Ecommerce.Core.dll
