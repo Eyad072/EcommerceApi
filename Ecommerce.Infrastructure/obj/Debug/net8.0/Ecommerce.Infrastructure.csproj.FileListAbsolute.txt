@@ -15,4 +15,3 @@ D:\New folder (2)\EcommerceAPI\Ecommerce.Infrastructure\obj\Debug\net8.0\refint\
 D:\New folder (2)\EcommerceAPI\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.pdb
 D:\New folder (2)\EcommerceAPI\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.genruntimeconfig.cache
 D:\New folder (2)\EcommerceAPI\Ecommerce.Infrastructure\obj\Debug\net8.0\ref\Ecommerce.Infrastructure.dll
-D:\New folder (2)\EcommerceAPI\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.sourcelink.json

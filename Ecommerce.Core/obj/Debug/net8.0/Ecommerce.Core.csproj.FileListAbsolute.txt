@@ -10,4 +10,3 @@ D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.dl
 D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\refint\Ecommerce.Core.dll
 D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.pdb
 D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\ref\Ecommerce.Core.dll
-D:\New folder (2)\EcommerceAPI\Ecommerce.Core\obj\Debug\net8.0\Ecommerce.Core.sourcelink.json

@@ -22,5 +22,6 @@ namespace Ecommerce.Core.Models
         public Cart? Cart { get; set; }
 
 
+        public DateTime UpdatedAt { get; set; }
     }
 }
